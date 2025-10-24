@@ -1,0 +1,45 @@
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    flex: 1;
+}
+
+.seat-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    max-width: 300px;
+}
+
+.seat-btn {
+    padding: 10px;
+    border: 2px solid #ddd;
+    background: #fff;
+    cursor: not-allowed;
+}
+
+.seat-btn.available {
+    background: #28a745;
+    color: white;
+    border-color: #28a745;
+}
+
+.seat-btn.booked {
+    background: #dc3545;
+    color: white;
+    border-color: #dc3545;
+}
+
+.trip-card {
+    transition: transform 0.2s;
+}
+
+.trip-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
